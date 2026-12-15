@@ -16,7 +16,7 @@ We release standalone, drop-in Hugging Face checkpoints (`trust_remote_code=Fals
 
 - **Reward Models (`1.7B–8B`):** Verified on Ai2 `RewardBench 2` (`ADDITIONAL_RESULTS.md` #306) and evaluated on `RM-Bench` & `JudgeBench`.
 - **Compact Text Embeddings (`<100M` & `<250M`):** Dense sub-100M and sub-250M checkpoints registered on `MTEB(eng, v2)` (`mteb#6274` merged).
-- **Probabilistic Time-Series Forecasting (`99.9M–200M`):** Drop-in `Chronos-2` and `TimesFM-2.5` checkpoints evaluated across all 97 official Salesforce `GIFT-Eval` configurations (`testdata_leakage: "No"`).
+- **Probabilistic Time-Series Forecasting (`82.5M–200M`):** Drop-in `TiRex-2`, `Chronos-2`, and `TimesFM-2.5` checkpoints evaluated across all 97 official Salesforce `GIFT-Eval` configurations (`testdata_leakage: "No"`).
 
 See [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks) for full tables separating externally verified entries, open submissions under review, and self-reported benchmarks.
 
