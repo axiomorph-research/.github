@@ -16,7 +16,7 @@ We release standalone, drop-in Hugging Face checkpoints (`trust_remote_code=Fals
 
 - **Reward Models (`1.7B–8B`):** Verified on Ai2 `RewardBench 2` (`ADDITIONAL_RESULTS.md` #306) and evaluated on `RM-Bench` & `JudgeBench`.
 - **Compact Text Embeddings (`<100M` & `<250M`):** Dense sub-100M and sub-250M checkpoints registered on `MTEB(eng, v2)` (`mteb#6274` merged).
-- **Probabilistic Time-Series Forecasting (`82.5M–200M`):** Drop-in `TiRex-2`, `Chronos-2`, and `TimesFM-2.5` checkpoints evaluated across all 97 official Salesforce `GIFT-Eval` configurations (`testdata_leakage: "No"`).
+- **Probabilistic Time-Series Forecasting (`47.7M–384.6M`):** Drop-in `Granite-PatchTST-FM-R2`, `TiRex-2`, `Chronos-2`, `Chronos-Bolt`, and `TimesFM-2.5` checkpoints evaluated across all 97 official Salesforce `GIFT-Eval` configurations (`testdata_leakage: "No"`; 4 releases Salesforce-replicated & merged: [`gift-eval#282`](https://github.com/SalesforceAIResearch/gift-eval/pull/282) · [`#284`](https://github.com/SalesforceAIResearch/gift-eval/pull/284) · [`#285`](https://github.com/SalesforceAIResearch/gift-eval/pull/285) · [`#286`](https://github.com/SalesforceAIResearch/gift-eval/pull/286)).
 
 See [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks) for full tables separating externally verified entries, open submissions under review, and self-reported benchmarks.
 
@@ -24,7 +24,7 @@ See [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benc
 Where methods remain proprietary or pre-publication (backdoor forensics, causal streaming anomaly detection, subpopulation robustness, data-centric noise detection, and post-hoc OOD detection), we evaluate strictly on standard public harnesses and archive full per-dataset / per-stream CSV ledgers under [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks) — explicitly separated from open-weight releases.
 
 ### 3. Live Operational Forecast Feeds
-Separate from static academic benchmarks, [`axiomorph-research/helio-est-1-feeds`](https://github.com/axiomorph-research/helio-est-1-feeds) publishes strictly causal, UTC-timestamped space weather forecast feeds (`HELIO-EST-1`) designed for transparent, forward-in-time third-party verification against independent physical measurements (NASA CCMC / Kyoto WDC).
+Separate from static academic benchmarks, [`axiomorph-research/helio-est-1-feeds`](https://github.com/axiomorph-research/helio-est-1-feeds) (`HELIO-EST-1` space weather) and [`axiomorph-research/astro-est-1-feeds`](https://github.com/axiomorph-research/astro-est-1-feeds) (`ASTRO-EST-1` optical transients) publish strictly causal, UTC-timestamped operational telemetry designed for transparent, forward-in-time third-party verification against independent physical measurements (NASA CCMC / Kyoto WDC / IAU TNS).
 
 ---
 
