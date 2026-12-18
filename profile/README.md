@@ -4,8 +4,8 @@ Independent research organization focused on **post-training optimization, weigh
 
 - **Hugging Face:** [`huggingface.co/axiomorph-research`](https://huggingface.co/axiomorph-research)
 - **Benchmark Hub:** [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks)
-- **Live Operational Feeds:** [`axiomorph-research/helio-est-1-feeds`](https://github.com/axiomorph-research/helio-est-1-feeds)
-- **Contact:** `contact@axiomorph-research.org` · `evals@axiomorph-research.org`
+- **Live Operational Feeds:** [`axiomorph-research/helio-est-1-feeds`](https://github.com/axiomorph-research/helio-est-1-feeds) · [`axiomorph-research/astro-est-1-feeds`](https://github.com/axiomorph-research/astro-est-1-feeds)
+- **Contact:** `feedback@axiomorph-research.org` · `evals@axiomorph-research.org` · `contact@axiomorph-research.org`
 
 ---
 
@@ -33,3 +33,9 @@ Separate from static academic benchmarks, [`axiomorph-research/helio-est-1-feeds
 - **Zero Test-Data Leakage:** Strict separation between adaptation/calibration corpora and target evaluation splits across every track.
 - **Transparent Verification Tiers:** Every entry in [`benchmarks`](https://github.com/axiomorph-research/benchmarks) is explicitly classified as *Third-Party Verified / Merged*, *Open-Weight Pending Review*, *Self-Reported / Black-Box*, or *Archived / Unreviewed*.
 - **Upstream Attribution & Licensing:** All derived checkpoints preserve full upstream base-model provenance and original open-source licenses.
+
+---
+
+## Community & Feedback
+
+Found an edge case, benchmark discrepancy, or integration issue with any of our checkpoints or feeds? Open a discussion in the corresponding Hugging Face **Community** tab, file a GitHub Issue, or email **`feedback@axiomorph-research.org`** — real-world user reports directly guide our next releases. If our open-weight releases or benchmarks are useful in your work, consider starring [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks) or liking the model cards on Hugging Face.
