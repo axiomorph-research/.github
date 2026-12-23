@@ -2,11 +2,12 @@
 
 Independent ML research organization building drop-in, production-hardened open-weight models, preference datasets, and live verifiable forecast feeds focused on frontier benchmark standing, real-world robustness, local 4-bit/edge parity, and calibrated reliability.
 
-- **Hugging Face:** [`huggingface.co/axiomorph-research`](https://huggingface.co/axiomorph-research)
+- **Website:** [`axiomorph-research.org`](https://www.axiomorph-research.org)
+- **Hugging Face:** [`huggingface.co/axiomorph-research`](https://huggingface.co/axiomorph-research) · [Local RAG & Utility Stack](https://huggingface.co/collections/axiomorph-research/local-rag-and-utility-stack-6b2b720429dd552d52d10740)
 - **Interactive Demo:** [`Axiomorph-Detect-v1-Demo`](https://huggingface.co/spaces/axiomorph-research/Axiomorph-Detect-v1-Demo)
 - **Benchmark Hub:** [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks)
 - **Live Operational Feeds:** [`helio-est-1-feeds`](https://github.com/axiomorph-research/helio-est-1-feeds) · [`astro-est-1-feeds`](https://github.com/axiomorph-research/astro-est-1-feeds) · [`hydro-est-1-feeds`](https://github.com/axiomorph-research/hydro-est-1-feeds) · [`gnss-est-1-feeds`](https://github.com/axiomorph-research/gnss-est-1-feeds)
-- **Social:** [@axiomorph-research.bsky.social](https://bsky.app/profile/axiomorph-research.bsky.social) · [u/Axiomorph_Research](https://www.reddit.com/user/Axiomorph_Research/)
+- **Social:** X [@Axiomorph_AI](https://x.com/Axiomorph_AI) · Bluesky [@axiomorph-research.bsky.social](https://bsky.app/profile/axiomorph-research.bsky.social) · Reddit [u/Axiomorph_Research](https://www.reddit.com/user/Axiomorph_Research/)
 - **Contact:** `feedback@axiomorph-research.org` (community/evals) · `contact@axiomorph-research.org` (licensing & commercial)
 
 ---
