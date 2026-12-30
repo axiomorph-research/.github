@@ -1,6 +1,6 @@
 # Axiomorph Research
 
-Independent ML research organization building drop-in, production-hardened open-weight models, preference datasets, and live verifiable forecast feeds — alongside a privately maintained AI detection, security guardrail, and verification stack.
+Independent ML research organization building drop-in, production-hardened open-weight models, preference datasets, and live verifiable forecast feeds, alongside a privately maintained AI detection, security guardrail, and verification stack.
 
 - **Website:** [`axiomorph-research.org`](https://www.axiomorph-research.org)
 - **Hugging Face:** [`huggingface.co/axiomorph-research`](https://huggingface.co/axiomorph-research) · [Featured Releases](https://huggingface.co/collections/axiomorph-research/featured-releases-start-here-6b28ce488bb41edf8ce5ddf1) · [Apple Silicon MLX Releases](https://huggingface.co/collections/axiomorph-research/apple-silicon-mlx-releases-6b2ff8ef42edd3aa7ced6aab)
@@ -12,14 +12,16 @@ Independent ML research organization building drop-in, production-hardened open-
 
 ---
 
-## What Sets Our Releases Apart
+## Core Specializations
 
-Every public Hugging Face checkpoint is a standard, standalone drop-in (`safetensors` / `ONNX` / `MLX`, `trust_remote_code=False`, zero custom Python wrappers) built on open Apache-2.0 / MIT backbones and evaluated for both benchmark standing and real-world deployment reliability:
+Every public release is a standalone drop-in (`safetensors`, `ONNX`, or `MLX`, `trust_remote_code=False`, zero custom runtime wrappers) built on open Apache-2.0 / MIT backbones and backed by independent cold-reload verification in [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks):
 
-- **Local `MLX` & Edge Quantization Parity:** Quantized models built to preserve accuracy and score stability under `3-bit`/`4-bit` local Apple Silicon (`MLX`) and pure-CPU (`ONNX`) deployment as well as full-precision serving.
-- **Production Hardening & Robustness:** Reduced susceptibility to formatting instability and real-world edge-case failure modes across deployment settings.
-- **Calibrated Reliability:** Stronger score calibration, well-ordered probabilistic intervals, and clear operating-envelope disclosures rather than raw uncalibrated outputs.
-- **Reproducible, Leakage-Free Verification:** Independent cold-reload verification on public test splits with transparent verification tiers tracked in [`axiomorph-research/benchmarks`](https://github.com/axiomorph-research/benchmarks).
+- **Model, Tokenizer & Safety Auditing:** Independent black-box behavioral QA, silent tokenizer and Unicode edge-case auditing across domain models, surface-invariance and decision-equity testing, and a privately maintained detection, prompt/agent guardrail, groundedness verification, and drift-monitoring stack.
+- **Apple Silicon `MLX` & Pure-CPU Edge Compression:** Native `mlx-lm` builds achieving ~4.2x to 4.4x compression while retaining up to 98.9% of `BF16` accuracy and delivering up to +6.9 pp over standard uniform 3-bit MLX across Qwen, Mistral, and Phi families, alongside pure-CPU `ONNX` speech recognition matching GPU `FP16` accuracy across all 5,559 LibriSpeech utterances at 6x to 11.5x realtime with zero PyTorch dependency.
+- **Compact Retrieval, Reranking & Preference Modeling:** Compact `<=500M` and `<100M` active embeddings merged across all 41 `MTEB(eng, v2)` tasks, long-context cross-encoder rerankers with 50% to 57% lower 4-bit quantization drift, open reward models verified on `RewardBench 2` and `RM-Bench`, and row-aligned preference weights.
+- **Zero-Shot Time-Series Forecasting & Operational Telemetry:** Compact `<1B` probabilistic forecasters evaluated across all 97 official Salesforce `GIFT-Eval` configurations (including checkpoints up to 49% smaller matching or outperforming larger reference baselines), and continuous strictly causal `CC0` scientific monitoring feeds (including IAU TNS discovery `AT 2026asnd`).
+
+*Custom model builds, independent model audits, hosted evaluation, and commercial licensing inquiries: `contact@axiomorph-research.org` · [www.axiomorph-research.org](https://www.axiomorph-research.org)*
 
 ---
 
@@ -29,7 +31,7 @@ Every public Hugging Face checkpoint is a standard, standalone drop-in (`safeten
 We release standalone, drop-in Hugging Face checkpoints (`trust_remote_code=False`, zero custom runtime wrappers) built on open Apache-2.0 / MIT backbones organized into curated collections so third parties and leaderboard maintainers can independently reproduce every reported score:
 
 - **[Apple Silicon `MLX` Releases](https://huggingface.co/collections/axiomorph-research/apple-silicon-mlx-releases-6b2ff8ef42edd3aa7ced6aab):** Ready-to-run quantized `mlx-lm` packages (`Apache-2.0` / `MIT`, zero local conversion step) spanning `8 GB`, `16 GB`, and `24 GB+` Apple Silicon Macs (custom MLX builds available upon request at `contact@axiomorph-research.org`).
-- **[Compact & Edge Models](https://huggingface.co/collections/axiomorph-research/compact-and-compressed-models-6b28ce49f4db6fa5d5b65a3f):** Hardware-efficient and pure-CPU (`ONNX`) checkpoints — including speech recognition (`ASR`) and compact text/retrieval models designed for laptops, desktops, and edge servers.
+- **[Compact & Edge Models](https://huggingface.co/collections/axiomorph-research/compact-and-compressed-models-6b28ce49f4db6fa5d5b65a3f):** Hardware-efficient and pure-CPU (`ONNX`) checkpoints, including speech recognition (`ASR`) and compact text/retrieval models designed for laptops, desktops, and edge servers.
 - **[Dense Embeddings](https://huggingface.co/collections/axiomorph-research/dense-and-multimodal-embeddings-6b28ce49f4db6fa5d5b65a34) & [Cross-Encoder Rerankers](https://huggingface.co/collections/axiomorph-research/cross-encoder-rerankers-6b2b3f0611b331504ccf8391):** Drop-in Apache-2.0 / MIT embedding models across `<100M` to `8B` tiers (`mteb` merged across all 41 `MTEB(eng, v2)` tasks) and long-context rerankers for two-stage RAG.
 - **[Reward Models & Decision Equity](https://huggingface.co/collections/axiomorph-research/reward-models-and-decision-equity-6b28ce4af4db6fa5d5b65a4f):** Drop-in open reward models verified on Ai2 `RewardBench 2` (`ADDITIONAL_RESULTS.md` #306) and evaluated on `RM-Bench` & `JudgeBench`.
 - **[Zero-Shot Time-Series Forecasters](https://huggingface.co/collections/axiomorph-research/zero-shot-time-series-forecasters-6b28ce4a814d3f2c25ccc192):** Drop-in probabilistic forecasters evaluated across all 97 official Salesforce `GIFT-Eval` configurations (`testdata_leakage: "No"`, Salesforce-replicated & merged) and `fev-bench`.
